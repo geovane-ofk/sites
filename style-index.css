@@ -1,0 +1,36 @@
+*{ 
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url("src/image/IMAGEM\ FUNDO\ DE\ SITE.png");
+    background-size: cover; 
+
+    background-repeat: no-repeat;
+    color: rgb(0, 253, 34);
+    
+}
+h1{
+    color: aliceblue;
+    border: 5px solid rgb(255, 0, 255);
+    margin: 150px;
+    padding: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #ffffff05;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(25px);
+    border-radius: 40px;
+    text-align: center;
+
+}
+
+
+
+header{
+    margin: 0px;
+    padding: 20px;
+    background-color: rgb(4, 212, 255);
+    text-align: center;
+}
